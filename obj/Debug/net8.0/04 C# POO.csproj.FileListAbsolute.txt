@@ -1,0 +1,42 @@
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/bin/Debug/net8.0/04 C# POO
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/bin/Debug/net8.0/04 C# POO.deps.json
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/bin/Debug/net8.0/04 C# POO.runtimeconfig.json
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/bin/Debug/net8.0/04 C# POO.dll
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/bin/Debug/net8.0/04 C# POO.pdb
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.AssemblyInfoInputs.cache
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.AssemblyInfo.cs
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.csproj.CoreCompileInputs.cache
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.dll
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/refint/04 C# POO.dll
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.pdb
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/04 C# POO.genruntimeconfig.cache
+/Users/larriagada/Downloads/Clases/2025-2/VJ RV-RA/N4-PB5-C1595(F)/04 C# POO/obj/Debug/net8.0/ref/04 C# POO.dll
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.AssemblyInfoInputs.cache
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.AssemblyInfo.cs
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.csproj.CoreCompileInputs.cache
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.dll
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/refint/04 C# POO.dll
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.pdb
+C:/Users/Altan_/source/repos/04 C# POO/bin/Debug/net8.0/04 C# POO.exe
+C:/Users/Altan_/source/repos/04 C# POO/bin/Debug/net8.0/04 C# POO.deps.json
+C:/Users/Altan_/source/repos/04 C# POO/bin/Debug/net8.0/04 C# POO.runtimeconfig.json
+C:/Users/Altan_/source/repos/04 C# POO/bin/Debug/net8.0/04 C# POO.dll
+C:/Users/Altan_/source/repos/04 C# POO/bin/Debug/net8.0/04 C# POO.pdb
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/04 C# POO.genruntimeconfig.cache
+C:/Users/Altan_/source/repos/04 C# POO/obj/Debug/net8.0/ref/04 C# POO.dll
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/bin/Debug/net8.0/04 C# POO
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/bin/Debug/net8.0/04 C# POO.deps.json
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/bin/Debug/net8.0/04 C# POO.runtimeconfig.json
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/bin/Debug/net8.0/04 C# POO.dll
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/bin/Debug/net8.0/04 C# POO.pdb
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.AssemblyInfoInputs.cache
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.AssemblyInfo.cs
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.csproj.CoreCompileInputs.cache
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.dll
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/refint/04 C# POO.dll
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.pdb
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/04 C# POO.genruntimeconfig.cache
+/Users/pokkzdev/Documents/Progamacion/04 C# POO/obj/Debug/net8.0/ref/04 C# POO.dll
